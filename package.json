@@ -8,16 +8,16 @@
     "test": "vitest run"
   },
   "dependencies": {
-    "@palisec/sdk": "^0.6.2",
+    "@palisec/sdk": "^0.6.3",
     "@openai/agents": "^0.22.0",
     "@langchain/core": "^1.5.1",
-    "ai": "^7.0.181",
+    "ai": "^7.0.185",
     "zod": "^4"
   },
   "devDependencies": {
-    "@types/node": "^22",
+    "@types/node": "^26",
     "tsx": "^4",
-    "typescript": "^5",
-    "vitest": "^3"
+    "typescript": "^7",
+    "vitest": "^5"
   }
 }
